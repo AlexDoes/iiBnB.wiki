@@ -8,12 +8,12 @@ iiBnB is a clone of AirBnB - an online marketplace application for hosting and f
 * Splash page for website.
 * The user will be able to sign up for a new account.
 * The user will be able to sign in with valid if the account already exists.
-* The user will be able to update account bio and upload a profile picture.
+* The user will be able to update account bio and upload a profile picture (AWS).
 * If the user attempts to sign in with invalid credentials, an error message will display.
 
 ## 3. Listings ( 2 Days ) ##
 * Logged-in users (Hosts) will be able to create new listings to advertise their residence for lodging.
-* Logged-in users (Hosts) will be able to upload images for the listing.
+* Logged-in users (Hosts) will be able to upload images (AWS) for the listing.
 * Logged-in users (Hosts) will be able to edit information regarding the lodging. (Description, Location, Date)
 
 ## 4. Reserving ( 2 Days ) ## 
