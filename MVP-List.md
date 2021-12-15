@@ -31,4 +31,9 @@ iiBnB is a clone of AirBnB - an online marketplace application for hosting and f
 
 ## 6. Search ( 3 Days ) ## 
 * Users will be able to search for listings by categories (location, price, accommodations, availability).
+* Users will be see suggestions while typing in the search bar.
 
+## 7. Production README ( 1 Day )
+
+## Bonus
+* To be appended.
