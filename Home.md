@@ -1,6 +1,9 @@
 Welcome to the iiBnB wiki!
 
-# iiBnB 
-[iiBnB](#)
+# [iiBnB](#)
 
 +[MVP List](MVP-list)
++[Database Schema](database-schema)
++[Frontend Routes and Components](routes)
++[Sample State](sample-state)
++[Backend Routes](backend-routes)
