@@ -35,5 +35,8 @@ iiBnB is a clone of AirBnB - an online marketplace application for hosting and f
 
 ## 7. Production README ( 1 Day )
 
-## Bonus
+## Bonus ( Tentative )
+* Append a map using AWS to listings to display relative location visually.
+
+
 * To be appended.
