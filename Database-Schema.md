@@ -52,7 +52,7 @@
 * index on `listing_id` , `guest_id`
 * `listing_id` references listings
 * `guest_id` references users
-* 'listing_id` belongs_to listing
+* `listing_id` belongs_to listing
 * `guest_id` belongs_to guest
 
 ## Reviews
@@ -76,7 +76,7 @@
 * index on `listing_id` , `guest_id`
 * `listing_id` references listings
 * `guest_id` references users
-* 'listing_id` belongs_to listing
+* `listing_id` belongs_to listing
 * `guest_id` belongs_to guest
 
 
