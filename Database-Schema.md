@@ -17,9 +17,13 @@
 * index on `session_token`, unique: true
 * index on `first_name` , `last_name`
 
+## listings
+
 | Column Name  | Data Type  | Details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key  | 
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| `host_id` | integer   |  not null, indexed, foreign_key |
+| `title`  |   |   |
+| `body`  |   |   |
+| `body`  |   |   |
+| `body`  |   |   |
