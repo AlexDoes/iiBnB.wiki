@@ -4,9 +4,10 @@
 |---|---|---|
 | `id`  | integer  | not null, primary key  | 
 | `email`  | string  |  not null, indexed, unique|
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| `password_digest`  | string  |  not null  |
+|  `first_name` | string  | not null, indexed  |
+| `last_name`  | string  | not null, indexed  |
+|  `session_token` |  string | not null, indexed, unique  |
+| `bio` | string | optional |
+| `created_at ` | datetime | not null |
+| `updated_at ` | datetime | not null |
