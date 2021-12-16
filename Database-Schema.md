@@ -16,3 +16,10 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 * index on `first_name` , `last_name`
+
+| Column Name  | Data Type  | Details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  | 
+|   |   |   |
+|   |   |   |
+|   |   |   |
