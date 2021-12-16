@@ -4,8 +4,8 @@ iiBnB is a clone of AirBnB - an online marketplace application for hosting and f
 
 # [iiBnB Heroku](#)
 
-* # [MVP List](MVP-list)
-* # [Database Schema](database-schema)
-* # [Frontend Routes and Components](routes)
-* # [Sample State](sample-state)
-* # [Backend Routes](backend-routes)
+* ### [MVP List](MVP-list)
+* ### [Database Schema](database-schema)
+* ### [Frontend Routes and Components](routes)
+* ### [Sample State](sample-state)
+* ### [Backend Routes](backend-routes)
