@@ -55,7 +55,7 @@
 * `listing_id` belongs_to listing
 * `guest_id` belongs_to guest
 
-## Reviews
+## reviews
 
 | Column Name  | Data Type  | Details  |
 |---|---|---|
