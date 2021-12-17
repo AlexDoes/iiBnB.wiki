@@ -7,6 +7,7 @@
 ## API Endpoints
 
 ### `users`
+* `GET /api/users/` to return all users.
 * `GET /api/users/:id` to search and display the specific user with their listings, reservations, and reviews they've interacted with.
 * `POST /api/users` to sign up as a new user.
 
