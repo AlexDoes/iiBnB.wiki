@@ -38,7 +38,26 @@
    * `ReserveForm`
       * `CalendarComponent`
 
+## If signed-in: 
 
+* `/reservations`
+   * `ReservationIndex`
+   * `ReviewForm`
+* `/listings/new`
+   * `ListingForm`
+* `/listings/:listingID/edit`
+   * `ListingForm`
+* `/account/edit`
+   * `AccountForm`
+
+## Modals:
+* `signin`
+* `signup`
+* `settings`
+* `profileDetails`
+* `listingForm`
+* `bookingForm`
+* `reviewForm`
 
 
 
