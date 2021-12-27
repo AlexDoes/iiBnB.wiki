@@ -81,5 +81,24 @@
       location: 3,
       value: 3,
       body: 'Fantastic!',
+    }
+  }
+},
+
+  session: {
+      currentUserId: 1
+  }
+
+  ui: {
+      modal: 'signin'
+  },
+
+  errors: { 
+    signin: ["Invalided credentials, please try again with valid credentials."],
+    listingForm: ["There was an error with your listing submission. Please review and submit again."],
+    reservationForm: ["There was an error reserving the listing. Please try again."],
+    reviewForm: ["There was an error with publishing your review. Please try again."]
+  }
+
 }
 ```
