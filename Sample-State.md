@@ -1,5 +1,5 @@
-`{
-entities: {
+```{
+ entities: {
   users: {
     1: {
       id: 1,
@@ -7,7 +7,7 @@ entities: {
       first_name: 'app',
       last_name: 'academy',
       bio: 'demo account!',
-      },
+      }
 
     12: {
       id: 12,
@@ -15,8 +15,7 @@ entities: {
       first_name: 'iibi',
       last_name: 'inc',
       bio: 'Official iibi account!',
-      },
-
+      }
   },
 
   listings: {
@@ -58,7 +57,7 @@ entities: {
     }
   },
 
-  reservations : {
+  reservations: {
     1: {
       id: 1,
       listingId: 3,
@@ -67,6 +66,20 @@ entities: {
       check_in_date: 12-25-2021,
       check_out_date: 12-27-2021,
     }
-  }
+  },
+
+  reviews: {
+    1: {
+      id: 1,
+      listingId: 3,
+      guestId: 4,
+      rating: 5,
+      cleanliness: 5,
+      communication: 4,
+      check_in: 5,
+      accuracy: 5,
+      location: 3,
+      value: 3,
+      body: 'Fantastic!',
 }
-}`
+```
